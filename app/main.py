@@ -15,7 +15,7 @@ def home() -> str:
   <title>Ciao</title>
 </head>
 <body>
-  <h1>Ciao dal Raspberry Pi</h1>
+  <h1>Ciao, questa versione è arrivata da sola</h1>
   <p>Versione {__version__}</p>
 </body>
 </html>

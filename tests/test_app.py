@@ -11,7 +11,7 @@ def test_home_mostra_saluto_e_versione():
 
     assert risposta.status_code == 200
     assert risposta.headers["content-type"].startswith("text/html")
-    assert "Ciao dal Raspberry Pi" in risposta.text
+    assert "Ciao, questa versione è arrivata da sola" in risposta.text
     assert f"Versione {__version__}" in risposta.text
 
 
