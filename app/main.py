@@ -24,4 +24,4 @@ def home() -> str:
 
 @app.get("/salute")
 def salute() -> dict[str, str]:
-    return {"stato": "rotto"}
+    return {"stato": "ok"}
